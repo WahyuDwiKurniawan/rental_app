@@ -2,7 +2,7 @@
 
 ## gate-1
 
-Video: <tautan YouTube unlisted>
+Video: <https://youtu.be/Y2_vcC6OW_U>
 
 - **Satu alur utama utuh.** Pengguna memilih mobil, mengisi nama penyewa dan durasi, lalu menyimpan; status mobil berubah menjadi "Disewa" di daftar dan beranda, dan sewa dapat diselesaikan sampai mobil tersedia lagi. Data hidup di memori.
 - **Navigasi antar layar.** Tiga layar: beranda, daftar mobil, dan form peminjaman, dihubungkan lewat `Navigator.push` dan `Navigator.pop`.
