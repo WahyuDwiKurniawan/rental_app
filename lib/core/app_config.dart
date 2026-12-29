@@ -1,0 +1,8 @@
+/// URL dan kunci publik Supabase dibaca saat build lewat --dart-define, jadi tidak pernah ditulis di kode atau di repo.
+class AppConfig {
+  static const supabaseUrl = String.fromEnvironment('SUPABASE_URL');
+  static const supabaseKey = String.fromEnvironment('SUPABASE_KEY');
+
+  static bool get isConfigured =>
+      supabaseUrl.isNotEmpty && supabaseKey.isNotEmpty;
+}
