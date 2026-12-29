@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Membatasi lebar konten agar tidak membentang di tablet atau jendela lebar.
+/// Membatasi lebar konten 
 class ContentWidth extends StatelessWidget {
   final Widget child;
   final double maxWidth;

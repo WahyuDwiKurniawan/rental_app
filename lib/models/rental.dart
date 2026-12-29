@@ -31,6 +31,17 @@ class Rental {
     setCarAvailability(car, false);
   }
 
+  /// Membangun ulang sewa dari data yang tersimpan (cache atau server). Tidak memeriksa maupun mengubah ketersediaan mobil; ketersediaan dihitung ulang oleh RentalStore dari seluruh daftar sewa.
+  Rental.restore({
+    required this.id,
+    required this.customer,
+    required this.car,
+    required this.durationDays,
+    required RentalStatus status,
+  }) : totalPrice = car.dailyRate * durationDays {
+    _status = status;
+  }
+
   void complete() {
     if (_status != RentalStatus.active) {
       throw RentalException('Hanya rental aktif yang dapat diselesaikan.');

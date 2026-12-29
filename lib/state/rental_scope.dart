@@ -2,8 +2,7 @@ import 'package:flutter/widgets.dart';
 
 import 'rental_store.dart';
 
-/// Menyediakan [RentalStore] ke seluruh pohon widget dan membangun ulang
-/// widget yang membacanya setiap kali store memanggil notifyListeners().
+/// Menyediakan [RentalStore] ke seluruh pohon widget dan membangun ulang  widget yang membacanya setiap kali store memanggil notifyListeners().
 class RentalScope extends InheritedNotifier<RentalStore> {
   const RentalScope({
     super.key,
